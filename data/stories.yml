@@ -1,0 +1,30 @@
+version: '2.0'
+stories:
+- story: reply to thanks
+  steps:
+  - intent: thanks
+  - action: utter_thanks
+- story: reply to to_sales
+  steps:
+  - intent: to_sales
+  - action: utter_to_sales
+- story: reply to help_main
+  steps:
+  - intent: help_main
+  - action: utter_help_main
+- story: reply to to_support
+  steps:
+  - intent: to_support
+  - action: utter_to_support
+- story: reply to greeting
+  steps:
+  - intent: greeting
+  - action: utter_greeting
+- story: reply to get_price
+  steps:
+  - intent: get_price
+  - action: utter_get_price
+- story: reply to check_device
+  steps:
+  - intent: check_device
+  - action: utter_check_device

@@ -1,0 +1,29 @@
+version: '2.0'
+intents:
+- thanks
+- to_sales
+- help_main
+- to_support
+- greeting
+- get_price
+- check_device
+entities:
+- device_model
+responses:
+  utter_greeting:
+  - text: Привет! Я менеджер отдела продаж. Хотите купить наши услуги?
+  utter_get_price:
+  - text: Наши услуги стоят от 1000 рублей. Оформить заказ?
+  utter_to_support:
+  - text: Похоже, у вас техническая проблема. Переключаю вас на инженера поддержки...
+  utter_help_main:
+  - text: Пожалуйста, попробуйте перезагрузить устройство. Помогло?
+  utter_thanks:
+  - text: Рад был помочь! Обращайтесь, если снова что-то сломается.
+  utter_to_sales:
+  - text: По вопросам покупок и оплаты вас проконсультирует менеджер. Перевожу...
+  utter_check_device:
+  - text: Интент check_device!
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

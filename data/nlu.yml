@@ -1,0 +1,62 @@
+version: '2.0'
+nlu:
+- intent: greeting
+  examples: '- привет
+
+    - здравствуйте
+
+    - добрый день
+
+    - хелло'
+- intent: get_price
+  examples: '- сколько стоит
+
+    - какая цена
+
+    - хочу купить
+
+    - прайс'
+- intent: to_support
+  examples: '- помощь
+
+    - не работает
+
+    - сломалось
+
+    - поддержка
+
+    - нужен мастер'
+- intent: help_main
+  examples: '- как починить
+
+    - ошибка системы
+
+    - не включается
+
+    - сломался принтер'
+- intent: thanks
+  examples: '- спасибо
+
+    - благодарю
+
+    - все заработало'
+- intent: to_sales
+  examples: '- хочу заказать еще
+
+    - купить запчасти
+
+    - новый заказ
+
+    - оплата'
+- lookup: device_model
+  examples: '- iPhone 15
+
+    - Samsung S23
+
+    - Pixel 8'
+- intent: check_device
+  examples: '- купил [Iphone](device_model)
+
+    - это [Samsung](device_model)
+
+    - модель [Pixel](device_model)'
